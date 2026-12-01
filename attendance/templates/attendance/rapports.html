@@ -239,11 +239,12 @@
         text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
     }
 
-    /* Bordures colorées sur le dessus */
-    .border-top-primary { border-top-color: #0d6efd !important; }
-    .border-top-success { border-top-color: #2ecc71 !important; }
-    .border-top-danger { border-top-color: #e74c3c !important; }
-    .border-top-info { border-top-color: #00f3ff !important; }
+    .stat-card.border-top-primary,
+    .stat-card.border-top-success,
+    .stat-card.border-top-danger,
+    .stat-card.border-top-info {
+        border-top-color: rgba(148, 163, 184, 0.35) !important;
+    }
 
     /* Badges & Buttons */
     .badge-glow {
